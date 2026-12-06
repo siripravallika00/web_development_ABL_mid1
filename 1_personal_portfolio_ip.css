@@ -1,44 +1,106 @@
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    background-color: #f4f4f4;
-    color: #333;
-}
 
-header {
-    background-color: #345b8c;
-    color: white;
-    text-align: center;
-    padding: 35px;
-}
-
-nav {
-    background-color: #222;
-    text-align: center;
-    padding: 12px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 15px;
-}
-
-section {
-    background-color: white;
-    margin: 20px auto;
-    padding: 20px;
-    max-width: 800px;
-    border-radius: 8px;
-}
-
-h2 {
-    color: #345b8c;
-}
-
-footer {
-    background-color: #222;
-    color: white;
-    text-align: center;
-    padding: 10px;
-}
+<!DOCTYPE html>
+<html>
+<head>
+<title>Siri Pravallika - Portfolio</title>
+<style>
+body{font-family:Arial,sans-serif;
+margin:0;
+background-color:#f4f4f4;
+color:#333;}
+header{background-color:#345b8c;
+color:white;
+text-align:center;
+padding:35px;}
+nav{background-color:#222;
+text-align:center;
+padding:15px;}
+nav a{color:white;
+text-decoration:none;
+margin:15px;}
+nav a:hover{color:skyblue;}
+section{background-color:white;
+margin:20px auto;
+padding:20px;
+max-width:800px;
+border-radius:8px;}
+h2{color:#345b8c;}
+ul{line-height:1.8;}
+button{background-color:#345b8c;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:5px;
+cursor:pointer;}
+button:hover{background-color:#222;}
+footer{background-color:#222;
+color:white;
+text-align:center;
+padding:10px;}
+</style>
+</head>
+<body>
+<header>
+<h1>Siri Pravallika</h1>
+<h3>First Year B.Tech Student</h3>
+<p>Welcome to My Personal Portfolio</p>
+</header>
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#hobbies">Hobbies</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="about">
+<h2>About Me</h2>
+<p>Hello! I am Siri Pravallika. I am a hardworking and enthusiastic person who loves learning new things and exploring new technologies.</p>
+<p>My goal is to improve my skills, gain knowledge, and achieve success in my career.</p>
+</section>
+<section id="education">
+<h2>Educational Qualifications</h2>
+<ul>
+<li>B.Tech - First Year (Currently Studying)</li>
+<li>Intermediate - Narayana College</li>
+<li>SSC - Sri Chaithanya School</li>
+</ul>
+</section>
+<section id="skills">
+<h2>Technical Skills</h2>
+<ul>
+<li>Python Programming</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>Basic Artificial Intelligence</li>
+<li>Machine Learning Basics</li>
+</ul>
+</section>
+<section id="hobbies">
+<h2>My Hobbies</h2>
+<ul>
+<li>Learning new technologies</li>
+<li>Exploring AI tools</li>
+<li>Programming</li>
+<li>Working on creative projects</li>
+</ul>
+</section>
+<section id="achievements">
+<h2>Achievements</h2>
+<p> I achived 560 in 10th grade and 880 in intermideate.</p>
+</section>
+<section id="resume">
+<h2>My Resume</h2>
+<p>Click below to view my resume.</p>
+<a href="resume.pdf" target="_blank"><button>View Resume</button></a>
+</section>
+<section id="contact">
+<h2>Contact Information</h2>
+<p>Name: Siri Pravallika</p>
+<p>Email: siripravallika00@gmail.com</p>
+<p>Phone: 9885165767</p>
+</section>
+<footer>
+<p>© 2026 Siri Pravallika | Personal Portfolio</p>
+</footer>
+</body>
+</html>
