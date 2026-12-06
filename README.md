@@ -6,7 +6,7 @@ This repository contains three case studies selected from the uploaded Web Devel
 2. College Information Website
 3. Online Learning Platform Interface
 
-Each project has a separate folder with its own `output.html`, `input.css`, and `README.md`.
+Each project has a separate folder with its own `input.txt , output.html`.
 
 ## Run
 Open the `output.html` file inside any project folder in a web browser.
