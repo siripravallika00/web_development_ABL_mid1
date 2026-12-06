@@ -11,4 +11,3 @@ Each project has a separate folder with its own `output.html`, `input.css`, and 
 ## Run
 Open the `output.html` file inside any project folder in a web browser.
 
-These are beginner practice examples. Replace sample names and contact details with your own information before submitting.
